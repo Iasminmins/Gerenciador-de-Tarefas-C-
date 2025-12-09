@@ -1,0 +1,14 @@
+C:\Users\iasmi\Downloads\Teste C#\bin\Debug\net9.0\Teste C#.exe
+C:\Users\iasmi\Downloads\Teste C#\bin\Debug\net9.0\Teste C#.deps.json
+C:\Users\iasmi\Downloads\Teste C#\bin\Debug\net9.0\Teste C#.runtimeconfig.json
+C:\Users\iasmi\Downloads\Teste C#\bin\Debug\net9.0\Teste C#.dll
+C:\Users\iasmi\Downloads\Teste C#\bin\Debug\net9.0\Teste C#.pdb
+C:\Users\iasmi\Downloads\Teste C#\obj\Debug\net9.0\Teste C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iasmi\Downloads\Teste C#\obj\Debug\net9.0\Teste C#.AssemblyInfoInputs.cache
+C:\Users\iasmi\Downloads\Teste C#\obj\Debug\net9.0\Teste C#.AssemblyInfo.cs
+C:\Users\iasmi\Downloads\Teste C#\obj\Debug\net9.0\Teste C#.csproj.CoreCompileInputs.cache
+C:\Users\iasmi\Downloads\Teste C#\obj\Debug\net9.0\Teste C#.dll
+C:\Users\iasmi\Downloads\Teste C#\obj\Debug\net9.0\refint\Teste C#.dll
+C:\Users\iasmi\Downloads\Teste C#\obj\Debug\net9.0\Teste C#.pdb
+C:\Users\iasmi\Downloads\Teste C#\obj\Debug\net9.0\Teste C#.genruntimeconfig.cache
+C:\Users\iasmi\Downloads\Teste C#\obj\Debug\net9.0\ref\Teste C#.dll

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>📋 Gerenciador de Tarefas</h1>
+            <p>Organize suas tarefas de forma simples e eficiente</p>
+        </header>
+
+        <!-- Estatísticas -->
+        <section class="stats">
+            <div class="stat-card">
+                <span class="stat-number" id="totalTarefas">0</span>
+                <span class="stat-label">Total</span>
+            </div>
+            <div class="stat-card concluidas">
+                <span class="stat-number" id="tarefasConcluidas">0</span>
+                <span class="stat-label">Concluídas</span>
+            </div>
+            <div class="stat-card pendentes">
+                <span class="stat-number" id="tarefasPendentes">0</span>
+                <span class="stat-label">Pendentes</span>
+            </div>
+            <div class="stat-card progresso">
+                <span class="stat-number" id="porcentagem">0%</span>
+                <span class="stat-label">Progresso</span>
+            </div>
+        </section>
+
+        <!-- Barra de Progresso -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <!-- Adicionar Tarefa -->
+        <section class="add-task">
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Digite uma nova tarefa..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" class="btn-add">
+                    <span>+</span> Adicionar
+                </button>
+            </form>
+        </section>
+
+        <!-- Filtros -->
+        <section class="filters">
+            <button class="filter-btn active" data-filter="todas">Todas</button>
+            <button class="filter-btn" data-filter="pendentes">Pendentes</button>
+            <button class="filter-btn" data-filter="concluidas">Concluídas</button>
+        </section>
+
+        <!-- Lista de Tarefas -->
+        <section class="task-list" id="taskList">
+            <!-- Tarefas serão inseridas aqui via JavaScript -->
+        </section>
+
+        <!-- Mensagem quando não há tarefas -->
+        <div class="empty-state" id="emptyState">
+            <span class="empty-icon">📝</span>
+            <p>Nenhuma tarefa cadastrada</p>
+            <small>Adicione sua primeira tarefa acima!</small>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Gerenciador de Tarefas v1.0 | Feito com C# e Web</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
